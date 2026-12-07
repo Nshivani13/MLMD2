@@ -1,20 +1,21 @@
-name: Automated Model Training
-on:
-push:
-  branches: ["main"]
-  pull_request:
- branches: ["main"]
+name: Automated Model Training 
 
- jobs:
+on:
+ push :
+  branches: ["main"]
+ pull_request:
+  branches: ["main"]
+
+jobs:
  train-model:
   runs-on: ubuntu-latest
 
   steps:
-  -name: Checkout Repository Code
-  uses: actions/checkout@v4
+-name: Checkout Repository Code
+uses: actions/checkout@v4
 
-  -name: Check Repository Files
-  run: |
+-name: Check Repository Files
+run: |
     echo "Current directory:"
     pwd
     echo "files in repository root:"
