@@ -29,8 +29,8 @@ def test_model_prediction(model,sample_data):
   assert predictions is not None
   #TEST 3:Check prediction dimensions
 def test_prediction_shape(model,sample_data):
-  predictiond=model.predict(sample_data)
-  assertb len(predictions) == len(sample_data)
+  predictions=model.predict(sample_data)
+  assert  len(predictions) == len(sample_data)
   #TEST 4:Check valid predictions labels
 def test_prediction_values(model,sample_data):
   predictions=model.predict(sample_data)
@@ -55,7 +55,7 @@ def test_make_prediction(model,sample_data):
   #TEST 8:Check probabilities returned by prediction function
 def test_make_prediction(model,sample_data)
 output=make_prediction(model,sample_data)
-probabilities=output["probabilities"]
+probabilities = output["probabilities"]
 assert "malignant" in probabilities
 assert "benign" in probabilities
 assert 0 <= probabilities["malignant"] <= 1
